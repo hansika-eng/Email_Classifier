@@ -1,0 +1,37 @@
+GET is used to:
+retrieve data,list items,search,filter
+It should never change the database.
+GET requests:
+Have no body,Are cached by browsers,Are safe & predictable
+Your examples:
+✔ GET /emails
+✔ GET /emails/1
+These are perfect GET endpoints.
+
+POST is used to:
+Create new data,Upload data,Send data to be processed,Modify server state
+POST requests have a body, usually JSON.
+Examples:
+✔ POST /emails/ingest
+✔ login, signup endpoints
+✔ form submissions
+✔ image uploads
+
+FastAPI is a tool (framework) in Python that lets you create web APIs very easily.
+Your backend needs APIs.
+To build APIs, you need a framework → FastAPI.
+Without FastAPI, your AI code and logic would just be a normal Python script that nobody can talk to.
+FastAPI turns your Python program into an online service that:
+Accepts requests,Processes them,Sends responses,Provides documentation,Handles validation,Manages routing,Serves JSON to frontend
+It’s the bridge between:
+👉 Your AI logic
+and
+👉 Your frontend / browser / user / mobile app
+
+
+Uvicorn is the server.
+FastAPI is the brain.
+Uvicorn opens port 8000
+FastAPI handles routing + validation + data conversion
+Together, they make your backend live.
+FastAPI turns your Python functions into real web APIs that your frontend or any client can use.
