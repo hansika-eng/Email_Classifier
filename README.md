@@ -67,5 +67,5 @@ Future Improvements
 -Vector Search
 -Analytics Dashboard
 
-Author
+Author:
 Hansika
